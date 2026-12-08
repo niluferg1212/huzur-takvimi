@@ -2,7 +2,7 @@
 
 Özel günler için basit bir paylaşım planlama uygulaması. Web Geliştirme (JavaScript) eğitimi projesidir, kurumun resmî sitesi değildir.
 
-**Canlı site:** _Netlify adresini buraya ekle_
+**Canlı site:** https://huzur-takvimi.netlify.app/
 
 ![Ekran görüntüsü](docs/ekran-goruntusu.png)
 
